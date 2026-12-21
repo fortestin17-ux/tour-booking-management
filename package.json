@@ -1,0 +1,26 @@
+{
+  "name": "tour-booking-management",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tour booking management system - Cloudflare Pages + Supabase (Auth + Postgres)",
+  "scripts": {
+    "build": "echo \"No build step\"",
+    "dev": "wrangler pages dev .",
+    "setup": "node scripts/setup-supabase.mjs",
+    "keygen": "node -e \"console.log(Buffer.from(crypto.getRandomValues(new Uint8Array(32))).toString('base64'))\"",
+    "check": "node scripts/check.mjs",
+    "test:bookingno": "node scripts/verify-bookingno.mjs",
+    "demo": "node scripts/demo-server.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.116.0"
+  },
+  "devDependencies": {
+    "pg": "^8.23.1",
+    "wrangler": "^4.135.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

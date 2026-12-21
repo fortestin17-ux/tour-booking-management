@@ -1,0 +1,9 @@
+# Cloudflare Pages: force the app shell and the v2 patch layer to always
+# revalidate, so a new deploy reaches every browser immediately instead of
+# being masked by heuristic caching of the old file.
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/patches/*
+  Cache-Control: no-cache

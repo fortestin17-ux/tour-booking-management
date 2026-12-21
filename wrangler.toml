@@ -1,0 +1,14 @@
+# Cloudflare Pages configuration.
+name = "tour-booking-management"
+compatibility_date = "2026-09-01"
+pages_build_output_dir = "."
+
+# Secrets are not stored here. Register them with `npm run setup`, or manually:
+#   npx wrangler pages secret put SUPABASE_URL
+#   npx wrangler pages secret put SUPABASE_ANON_KEY
+#   npx wrangler pages secret put SUPABASE_SERVICE_ROLE_KEY
+#   npx wrangler pages secret put SETTINGS_MASTER_KEY      (generate with `npm run keygen`)
+#
+# SUPABASE_URL / SUPABASE_ANON_KEY : public values served to the browser via /api/public-config
+# SUPABASE_SERVICE_ROLE_KEY        : server-only secret
+# SETTINGS_MASTER_KEY              : base64 32-byte key that encrypts stored API credentials
